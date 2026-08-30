@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epkde"
+version = "0.1.1"
+description = "Bayesian bandwidth selection for multivariate KDE via Expectation Propagation"
+readme = "README.md"
+license = { text = "GPL-3.0" }
+authors = [
+  { name = "Maurizio Filippone", email = "maurizio.filippone@kaust.edu.sa" },
+]
+keywords = ["multivariate", "kernel density estimation", "bandwidth selection",
+            "Bayesian inference", "expectation propagation", "machine learning"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Operating System :: OS Independent",
+]
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.22",
+  "scipy>=1.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "matplotlib"]
+
+[project.urls]
+Homepage = "https://github.com/mauriziofilippone/epkde-python"
+Repository = "https://github.com/mauriziofilippone/epkde-python"
+"Bug Tracker" = "https://github.com/mauriziofilippone/epkde-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["epkde*"]
